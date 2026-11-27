@@ -1,0 +1,168 @@
+@font-face{font-family:Cormorant;src:url('/assets/font-1.ttf');font-display:swap;font-weight:400}@font-face{font-family:Cormorant;src:url('/assets/font-0.ttf');font-display:swap;font-style:italic}@font-face{font-family:Manrope;src:url('/assets/font-5.ttf');font-display:swap;font-weight:400}@font-face{font-family:Manrope;src:url('/assets/font-6.ttf');font-display:swap;font-weight:500}
+:root{--page:#FFFAFC;--deep:#872958;--brand:#B53E7A;--muted:#715C68;--text:#352632;--line:#E4CFDA;--ink:#352632;--surface:#F7EDF2;--on-brand:#FFFFFF;font-size:16px;color-scheme:light}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--page);color:var(--text);font:400 1rem/1.8 Manrope,Arial,sans-serif}body:before{content:'';position:absolute;inset:0 0 auto;height:850px;pointer-events:none;background:radial-gradient(ellipse at 75% 30%,#B53E7A0D,transparent 65%);z-index:-1}a{color:inherit;text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-skip-ink:auto;transition:text-underline-offset .2s ease}a:hover,a:focus-visible{text-decoration-thickness:2px;text-underline-offset:.3em}button,input{font:inherit}button,a,input,summary{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #B53E7A;outline-offset:5px}img{display:block;max-width:100%;height:auto}figure,p{margin:0}p+p{margin-top:20px}h1,h2,h3{font-weight:400;margin:0;line-height:1.02}h1,h2{font-family:Cormorant,Georgia,serif}h1{font-size:clamp(3.6rem,5.75vw,6.15rem);letter-spacing:-.035em}h2{font-size:clamp(2.8rem,4.25vw,4.5rem);letter-spacing:-.025em}em{font-weight:400;color:var(--brand)}.wrap{width:min(1320px,calc(100% - 112px));margin:auto}.header{height:100px;border-bottom:1px solid var(--line);width:calc(100% - 112px);margin:auto;display:flex;align-items:center;gap:30px}.brand{display:flex;align-items:center;gap:15px;line-height:1.3}.brand img{width:80px;height:auto;flex-shrink:0;opacity:0}.brand span{font-family:Cormorant,Georgia,serif;font-size:1.65rem}.brand small{display:block;font:400 .875rem/1.6 Manrope,Arial,sans-serif;color:var(--muted);margin-top:4px}.header nav{display:flex;gap:32px;margin-left:auto;font-size:.875rem}.header>.text-link{margin-left:auto}.button{display:inline-flex;justify-content:center;align-items:center;min-height:54px;padding:13px 28px;border:1px solid var(--brand);background:var(--brand);color:var(--on-brand);font-size:.95rem;font-weight:500;cursor:pointer;transition:background .2s,color .2s}.button:hover{background:#872958;border-color:#872958}.button.small{min-height:44px;padding:9px 21px}.text-link{display:inline-block;padding-bottom:3px;font-size:.95rem}.text-link:hover{color:var(--brand)}.hero{display:grid;grid-template-columns:1.08fr 1fr;gap:7%;align-items:center;padding:76px 0 65px}.hero .lead{max-width:550px;margin-top:30px;color:#65515E;font-size:1.05rem;line-height:1.8}.actions{display:flex;align-items:center;gap:30px;margin-top:32px}.hero-place{margin-top:38px;font-size:.875rem;color:var(--brand)}.hero-place span{color:var(--muted);margin-left:16px}.hero-image{position:relative;padding:18px 0 0 18px}.hero-image img{width:100%;height:520px;object-fit:cover;object-position:59% center}.hero-image figcaption{font-family:Cormorant,Georgia,serif;font-style:italic;font-size:1.6rem;text-align:right;color:var(--brand);margin-top:18px}.facts{display:grid;grid-template-columns:repeat(3,1fr);padding:30px 0 56px;gap:35px}.facts>div{display:flex;gap:24px;align-items:center;border-top:1px solid var(--line);padding-top:25px}.facts strong{font-family:Cormorant,Georgia,serif;font-size:3.5rem;font-weight:400;line-height:1;color:var(--brand);white-space:nowrap}.facts p{font-size:.875rem;color:var(--muted);line-height:1.65}.light{background:#F7EDF2;color:var(--ink);color-scheme:light}.light em{color:#B53E7A}.story{padding:100px 0;display:grid;grid-template-columns:1fr 1fr;gap:60px 9%}.story-copy{padding-top:4px;color:#65515E}.large{font-size:1.2rem;line-height:1.75;color:var(--ink)}.story-photo img{width:100%;aspect-ratio:1.7;object-fit:cover}.story figcaption,.photo-grid figcaption{font-size:.875rem;line-height:1.7;margin-top:15px;color:#715C68}.story-note{align-self:center}.story-note>p{font:400 2.7rem/1.2 Cormorant,Georgia,serif;margin:20px 0 30px}.needs{padding:110px 0 85px;display:grid;grid-template-columns:1fr 1fr;gap:45px 10%}.budget-amount{font:400 clamp(3rem,5vw,5rem)/1.1 Cormorant,Georgia,serif;white-space:nowrap;margin:45px 0 12px;color:var(--brand)}.budget-label{font-size:1rem;color:var(--text);margin-bottom:20px}.budget>p:not(.budget-label){color:var(--muted)}.budget>.button{margin-top:30px}.needs-list article{border-top:1px solid var(--line);padding:22px 0}.needs-list h3{font-family:Cormorant,Georgia,serif;font-size:1.9rem;color:var(--brand);line-height:1.2;margin-bottom:8px}.needs-list p{color:var(--muted)}.source-note{font-size:.875rem;line-height:1.7;color:var(--muted)}.needs>.source-note{grid-column:1/-1;max-width:780px}.life{padding:95px 0 65px}.section-top{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:45px}.section-top>p{max-width:400px;color:#715C68}.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.photo-grid img{aspect-ratio:1.6;object-fit:cover;width:100%}.life .source-note{color:#715C68;margin-top:22px}.future{text-align:center;max-width:1000px;padding:110px 0}.future .lead{max-width:800px;margin:35px auto 20px;color:#65515E}.future>p:last-child{color:var(--muted);max-width:700px;margin:auto}.event-band{background:#F1DFE8}.event-inner{display:grid;grid-template-columns:1.3fr 1fr;gap:12%;padding:70px 0;align-items:center}.event-inner p{max-width:570px;margin:25px 0;color:#65515E}.outline{background:transparent;color:var(--brand)}.outline:hover{color:var(--on-brand)}.event-date{border-left:1px solid #D9B7C8;padding:20px 0 20px 55px}.event-date>span{color:var(--brand);font-size:.95rem}.event-date strong{display:block;font:400 2.9rem/1.15 Cormorant,Georgia,serif;margin-top:22px}.faq{padding:100px 0;display:grid;grid-template-columns:1fr 1.7fr;gap:60px}.faq details{border-bottom:1px solid var(--line);padding:23px 0}.faq details:last-child{border-bottom:0}.faq details:first-child{border-top:1px solid var(--line)}.faq summary{cursor:pointer;position:relative;padding-right:35px;list-style:none;font-size:1.1rem}.faq summary:after{content:'+';position:absolute;right:2px;top:0;font-size:1.6rem;color:var(--brand);line-height:1.2}.faq details[open] summary:after{content:'−'}.faq details p{margin-top:20px;color:var(--muted)}.faq details a{margin-top:16px}.closing{text-align:center;padding:55px 0 100px;border-top:1px solid var(--line)}.closing h2{font-size:clamp(3.7rem,6vw,6rem)}.closing>p{margin:25px 0 30px;color:var(--muted)}.footer{padding:35px 0;display:flex;gap:35px;align-items:center;border-top:1px solid var(--line);font-size:.875rem;color:var(--muted)}.footer>div{margin-left:auto;display:flex;flex-direction:column;gap:5px}.footer a:hover{color:var(--brand)}.footer>span{color:var(--brand);margin-left:auto}.skip{position:absolute;top:-100px;background:var(--brand);color:var(--on-brand);padding:15px;z-index:10}.skip:focus{top:10px}.donate-layout{display:grid;grid-template-columns:1fr 1fr;gap:9%;padding:70px 0 90px;align-items:start}.donate-intro h1{font-size:clamp(3.5rem,4.9vw,5rem)}.donate-intro>.lead{margin:25px 0 30px;color:var(--muted);max-width:500px}.donate-intro>img{width:100%;aspect-ratio:1.8;object-fit:cover}.direct-help{padding-top:36px}.direct-help h2{font-size:2.5rem}.direct-help p{margin:20px 0;color:var(--muted)}.phone{display:block;margin-top:15px;color:var(--brand)}.donation-card{background:#F7EDF2;color:var(--ink);padding:40px;color-scheme:light}.donation-card h2{font-size:3rem;white-space:nowrap}.notice{background:#F1DFE8;padding:20px;margin:25px 0;font-size:.875rem;line-height:1.7;border-left:2px solid #B53E7A}.notice strong{font-weight:500}.notice p{margin-top:12px}.donation-card fieldset{margin:0;padding:0;border:0;min-width:0}.donation-card legend{margin-bottom:15px;font-weight:500;font-size:.95rem}.amount-options{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:22px}.amount-options button{background:transparent;border:1px solid #B99BAA;color:var(--ink);padding:11px;cursor:pointer}.amount-options button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}.donation-card label{font-size:.875rem}.amount-input{display:flex;align-items:center;border:1px solid #B99BAA;margin-top:8px;padding-right:18px;background:white}.amount-input input{min-width:0;width:100%;padding:14px;background:transparent;border:0;color:var(--ink);font-size:1.1rem}.check{display:flex;align-items:start;gap:12px;margin:23px 0;font-size:.875rem;line-height:1.6;cursor:pointer}.check input{margin:4px 0 0;min-width:18px;width:18px;height:18px;accent-color:var(--brand)}.pay-button{width:100%;background:var(--brand);border-color:var(--brand);color:var(--on-brand)}.pay-button:hover{background:#872958;border-color:#872958}.payment-note{font-size:.875rem;line-height:1.65;color:#715C68;margin-top:16px}.official-link{margin-top:25px;font-size:.875rem}.recipient{border-top:1px solid #E4CFDA;padding-top:23px;margin-top:28px;font-size:.875rem;line-height:1.65;color:#715C68}.recipient>span{font-size:.875rem}.recipient p{margin-top:8px}
+@media(min-width:1600px){.hero-image img{height:580px}}@media(max-width:1150px){.wrap,.header{width:calc(100% - 64px)}.header nav{gap:20px}.facts>div{display:block}.facts p{margin-top:10px}.hero{gap:5%}.hero-image img{height:480px}.hero-place span{display:block;margin:0}.footer{flex-wrap:wrap}.donate-layout{gap:5%}.donation-card{padding:30px}}@media(max-width:800px){.wrap,.header{width:calc(100% - 40px)}.header{height:84px;gap:12px}.brand{gap:10px}.brand img{width:64px;height:auto}.brand span{font-size:1.4rem}.brand small{font-size:.875rem}.header nav{display:none}.header>.button{margin-left:auto;padding:8px 14px;font-size:.875rem}.hero{grid-template-columns:1fr;padding-top:45px;gap:40px}.hero h1{font-size:4.9rem}.hero .lead{max-width:620px}.hero-image{width:100%;padding:12px 0 0 12px}.hero-image img{height:auto;aspect-ratio:1.4;object-position:center}.hero-place{margin-top:25px}.hero-place span{display:inline;margin-left:12px}.facts{gap:18px;padding-top:0}.facts strong{font-size:2.6rem}.facts p{font-size:.875rem}.story{grid-template-columns:1fr;padding:65px 0;gap:30px}.story-note{padding-top:10px}.story-note>p{font-size:2.4rem}.needs{grid-template-columns:1fr;padding:65px 0;gap:35px}.budget-amount{font-size:4.4rem;margin-top:32px}.needs-list article{padding:20px 0}.life{padding:65px 0 45px}.section-top{display:block}.section-top>p{margin-top:25px}.photo-grid{gap:20px}.future{padding:70px 0}.event-inner{grid-template-columns:1fr;gap:40px;padding:60px 0}.event-date{border-left:0;border-top:1px solid #D9B7C8;padding:25px 0 0}.event-date strong{font-size:2.4rem}.faq{grid-template-columns:1fr;padding:65px 0;gap:35px}.closing{padding:55px 0 70px}.footer{gap:25px;align-items:start}.footer>div{margin-left:0}.footer>.brand{width:100%}.donate-layout{grid-template-columns:1fr;padding:45px 0 60px;gap:45px}.donate-intro>img{max-height:280px}.donation-card{padding:30px}.donate-intro h1{font-size:4rem}}@media(max-width:430px){.brand small{max-width:160px;font-size:.875rem}.brand img{width:56px;height:auto}.brand span{font-size:1.3rem}.hero h1{font-size:3.5rem}.hero .lead{font-size:1rem}.actions{gap:22px}.actions .button{padding:12px 20px}.hero-place span{display:block;margin:0}.facts{grid-template-columns:1fr;gap:18px;padding-bottom:40px}.facts>div{display:flex;gap:25px;padding-top:18px}.facts strong{min-width:135px}.facts p{margin:0}.photo-grid{grid-template-columns:1fr;gap:30px}.donation-card{padding:25px 20px}.donate-intro h1{font-size:3.5rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Complement non-breaking final word pairs with balanced headings and prose. */
+h1,h2,h3{text-wrap:balance}p,figcaption,summary,label,legend{text-wrap:pretty}
+/* Conservative narrow-screen sizes also keep the protected phrases legible without JS. */
+@media(max-width:600px){.donate-intro h1{font-size:clamp(2rem,8.5vw,3rem)}.future h2{font-size:clamp(1.9rem,7.5vw,2.8rem)}.story-note>p{font-size:clamp(1.9rem,8vw,2.4rem)}}
+
+/* Inline payment section: fluid columns, natural height, and no nested scrolling. */
+.donation-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start;padding:90px 0 110px;border-top:1px solid var(--line)}
+.donation-intro{min-width:0;padding-top:12px}
+.donation-intro>p{max-width:520px;color:var(--muted);margin-top:26px}
+.donation-intro .lead{font-size:1.15rem}
+.donation-intro .direct-help{margin-top:36px;padding-top:30px;border-top:1px solid var(--line)}
+.donation-intro .direct-help h3{font:400 2.1rem/1.15 Cormorant,Georgia,serif;color:var(--brand)}
+.donation-section>.donation-card,.donate-layout>.donation-card{width:100%;min-width:0;max-width:100%}
+.donation-card{padding:clamp(20px,3vw,40px)}
+.donation-card form,.donation-card fieldset,.amount-options,.amount-input,.check>span{min-width:0;max-width:100%}
+.amount-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+.amount-options button{white-space:nowrap;min-width:0}
+.check{align-items:flex-start}
+@media(max-width:900px){.donation-section{grid-template-columns:minmax(0,1fr);gap:36px;padding:65px 0}.donation-intro{max-width:640px}.donation-section>.donation-card{max-width:680px;justify-self:center}}
+@media(max-width:430px){.donation-card{padding:24px 18px}.donation-card h2{font-size:2.6rem}.donation-section .direct-help{margin-top:26px}}
+
+/* School identity: the original logo alpha preserves its artwork in the brand colour. */
+.brand .school-mark{display:block;flex:0 0 auto;line-height:0;background:var(--brand);-webkit-mask:url('/assets/school-logo.png') center/contain no-repeat;mask:url('/assets/school-logo.png') center/contain no-repeat}
+.donation-card{background:#FFFFFF;border:1px solid var(--line)}
+.amount-options button:hover{border-color:var(--brand)}
+.header nav a:hover{color:var(--brand)}
+.hero-image{isolation:isolate}
+
+/* Event-specific Congress typography matches the Hanukkah site's text treatment. */
+@font-face{font-family:'Charis SIL';src:url('/assets/charis-sil-regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+.event-band .congress-name-type{font-family:'Charis SIL',serif;font-weight:400;font-style:normal;text-transform:uppercase;letter-spacing:normal}
+.event-link{color:#091B2C;font-size:1rem;line-height:1.8;text-decoration-line:underline;text-decoration-color:#99733B;text-decoration-thickness:1px;text-underline-offset:.3em;transition:color .2s,text-decoration-color .2s}
+.event-link:hover,.event-link:focus-visible{color:#795B26;text-decoration-color:currentColor}
+
+/* Monetary amounts use the Hanukkah site's phone-number typeface. */
+@font-face{font-family:'Roboto Mono';src:url('/assets/roboto-mono-variable.ttf') format('truetype');font-weight:100 700;font-style:normal;font-display:swap}
+:root{--money-font:'Roboto Mono','SFMono-Regular',Consolas,monospace}
+.money-amount,.budget-amount,.amount-options button,.amount-input input,.amount-input>span{font-family:var(--money-font);font-weight:500;font-style:normal;font-variant-numeric:lining-nums tabular-nums;letter-spacing:normal}
+.money-amount{white-space:nowrap}
+.budget-amount{font-size:clamp(2rem,5vw,4rem);line-height:1.2}
+
+/* Treat the full Congress name as one line, including on small screens. */
+.event-band .congress-name-type{display:inline-block;max-width:100%;overflow:hidden;vertical-align:bottom;white-space:nowrap;font-size:clamp(.875rem,2.5vw,1rem)}
+.congress-name-line{display:inline-block;white-space:nowrap;transform-origin:left center}
+
+/* Featured school films and a responsive gallery of everyday moments. */
+.video-section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:24px}
+.video-section-heading h3{font:400 clamp(2rem,3vw,2.6rem)/1.15 Cormorant,Georgia,serif;color:var(--ink)}
+.video-section-heading p{color:var(--muted);font-size:.95rem;max-width:430px}
+.featured-videos{display:grid;grid-template-columns:minmax(0,1fr);max-width:960px;margin-inline:auto;gap:30px}
+.school-video-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
+.everyday-heading{margin-top:62px}.photo-heading{margin-top:60px}
+.video-card{min-width:0;margin:0}
+.video-frame{position:relative;aspect-ratio:16/9;background:var(--ink);isolation:isolate;overflow:hidden}
+.video-frame video{display:block;width:100%;height:100%;object-fit:contain;background:var(--ink)}
+.video-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:transparent;border:0;color:#FFFFFF;cursor:pointer;padding:20px}
+.video-play[hidden],.video-error[hidden]{display:none}
+.video-play-symbol{display:grid;place-items:center;width:62px;height:62px;background:var(--brand);border:1px solid #FFFFFF80;border-radius:50%;box-shadow:0 4px 22px #35263233;transition:background .2s,transform .2s,opacity .2s}
+.video-play-symbol svg{width:28px;height:28px;display:block}
+.video-play:hover .video-play-symbol{background:var(--deep);transform:scale(1.06)}
+.video-play:focus-visible{outline:3px solid #FFFFFF;outline-offset:-7px}
+.video-card figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:15px;margin-top:15px;line-height:1.6}
+.video-title{color:var(--ink);font-size:1rem}
+.video-duration{color:var(--muted);font:400 .875rem/1.5 var(--money-font);white-space:nowrap;flex:none}
+.video-error{font-size:.875rem;color:var(--ink);margin-top:12px}.video-error a{text-decoration:underline}
+@media(max-width:1000px){.school-video-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.featured-videos{grid-template-columns:minmax(0,1fr);gap:32px}.video-section-heading{display:block}.video-section-heading p{margin-top:12px}.school-video-gallery{grid-template-columns:minmax(0,1fr);gap:28px}.everyday-heading{margin-top:46px}.photo-heading{margin-top:44px}.video-play-symbol{width:56px;height:56px}}
+
+@media(hover:hover) and (pointer:fine){.video-play-symbol{opacity:0}.video-frame:hover .video-play-symbol,.video-play:focus-visible .video-play-symbol{opacity:1}}
+
+/* Ordinary text spaces copy cleanly; CSS controls spacing and wrapping. */
+.money-amount,.budget-amount,.amount-options button{white-space:nowrap;word-spacing:-.3em}
+.currency-symbol{font-size:inherit;line-height:inherit;font-weight:700}
+
+/* Center a shared label width, then align each amount to its right edge. */
+.amount-options button{display:grid;place-items:center}
+.amount-options .amount-value{inline-size:calc(8ch - .6em);text-align:right}
+
+.congress-name-type{font-family:'Charis SIL','Frank Ruhl Libre',serif;font-size:15px;font-weight:400;text-transform:uppercase;letter-spacing:normal}
+
+/* One focus ring encloses the complete amount control, including its currency. */
+.amount-input:focus-within{outline:2px solid var(--brand);outline-offset:3px}
+.amount-input input{flex:1 1 auto;width:0;line-height:1.5}
+.amount-input input:focus{outline:none}
+.amount-input input::placeholder{font-family:Manrope,Arial,sans-serif;font-size:1rem;font-weight:400;color:var(--muted);opacity:1}
+.amount-input>span{flex:0 0 auto}
+
+/* Enlarge only idle, clickable video thumbnails without moving their frames. */
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .video-frame video{transition:transform .35s ease;transform-origin:center}
+  .video-frame:hover video:not([controls]),.video-frame:focus-within video:not([controls]){transform:scale(1.1)}
+}
+
+/* Stack long fact labels before they can overflow a phone-sized viewport. */
+@media(max-width:600px){
+  .facts{grid-template-columns:minmax(0,1fr);gap:18px;padding-bottom:40px}
+  .facts>div{display:flex;gap:24px;padding-top:18px;min-width:0}
+  .facts strong{min-width:135px;font-size:2.6rem}
+  .facts p{margin:0}
+}
+
+/* This caption deliberately uses two lines with ordinary spaces. */
+.facts .continuity-copy{white-space:nowrap}
+.facts>div:last-child{display:flex;flex-wrap:nowrap;gap:16px}
+.facts>div:last-child>strong{flex:0 1 auto;min-width:0}
+.facts .continuity-copy{flex:0 0 auto}
+@media(min-width:601px) and (max-width:1100px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts>div:last-child{grid-column:1/-1}}
+
+/* The appeal separates immediate rent, ongoing costs and the future building. */
+.budget .rent-rate{font-size:1.1rem;color:var(--brand);margin:0 0 22px}
+.operating-total{font-size:1.1rem;color:var(--ink)}
+.operating-breakdown{margin:20px 0 0}
+.operating-breakdown>div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.operating-breakdown dt{color:var(--muted)}
+.operating-breakdown dd{margin:0;text-align:right}
+.future>.budget-label{color:var(--ink);margin:0 auto 20px}
+.future>.button{margin:30px 0 24px}
+.future>.source-note{font-size:.875rem;line-height:1.7;max-width:700px;margin:auto}
+.donate-goals{margin-top:24px;color:var(--muted)}
+.donate-goals .text-link{margin-top:16px}
+#direct-school-help{scroll-margin-top:100px}
+@media(max-width:600px){.operating-breakdown>div{display:block}.operating-breakdown dd{margin-top:4px;text-align:left}}
+
+.school-name{font-family:Cormorant,Georgia,serif;font-size:18px}
+
+.event-inner>div{min-width:0}
+
+/* Independent columns keep the story compact without visible card containers. */
+.story{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px;padding-block:64px}
+.story-column{display:grid;gap:24px;min-width:0;align-content:start}
+.story-heading,.story-copy,.story-note{padding:0;border:0;border-radius:0;background:none}
+.story-heading h2{font-size:clamp(2.4rem,3.8vw,4rem)}
+.story-copy p+p{margin-top:16px}
+.story-photo{overflow:visible;background:none;border:0;border-radius:0}
+.story-photo img{aspect-ratio:1.5}
+.story-photo figcaption{margin:15px 0 0;padding:0}
+.story-note{align-self:start}
+.story-note>p{font-size:clamp(1.75rem,2.6vw,2.4rem);line-height:1.2;margin:0 0 20px}
+@media(max-width:800px){
+  .story{grid-template-columns:minmax(0,1fr);gap:20px;padding-block:40px}
+  .story-column{display:contents}
+  .story-heading{order:1}.story-copy{order:2}.story-photo{order:3}.story-note{order:4}
+  .story-heading h2{font-size:clamp(2.1rem,6vw,3rem)}
+}
+
+/* Filled buttons are controls; ordinary text links retain their underline. */
+a.button:not(.outline),a.button:not(.outline):hover,a.button:not(.outline):focus-visible{text-decoration:none}
+.button,button{-webkit-user-select:none;user-select:none}
+
+/* The initiating organisation and the event have independent destinations. */
+.event-inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,7vw,100px);align-items:start;padding-block:64px}
+.event-inner h2{font-size:clamp(2rem,3.1vw,3rem);line-height:1.1}
+.event-inner p{max-width:none;margin:24px 0;color:var(--muted)}
+.partner-identity{display:flex;align-items:center;gap:16px;margin-top:24px;color:inherit;max-width:100%;width:fit-content}
+.partner-logo{width:48px;height:auto;flex:none}
+.partner-wordmark{width:192px;min-width:0;height:auto}
+.event-inner .event-details{display:flex;flex-direction:column;gap:2px;color:var(--text);font-size:1rem}
+.event-inner .text-link,.event-inner .event-link{font-size:1rem}
+@media(max-width:800px){.event-inner{grid-template-columns:1fr;gap:40px;padding-block:44px}.partner-identity{gap:12px}.partner-logo{width:40px}}
+
+/* Main appeal sits beside the introduction at its natural video ratio. */
+.hero-video{width:100%;min-width:0;align-self:center}
+.hero-video .video-title{min-width:0}
+.hero-video .video-frame{aspect-ratio:16/9}

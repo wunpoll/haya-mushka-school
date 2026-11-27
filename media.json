@@ -1,0 +1,84 @@
+[
+  {
+    "slug": "school-appeal",
+    "title": "Обращение в поддержку школы",
+    "duration": 224.0,
+    "source_name": "WhatsApp Video 2026-11-20 at 12.24.45.mp4",
+    "source_sha256": "3c1a7f109c490df8a0f4004c2a3bfeb1ed040079d2eb737612317460357ee887",
+    "featured": true,
+    "size": 19552245,
+    "poster": "school-appeal-poster.jpg"
+  },
+  {
+    "slug": "lessons-outdoors",
+    "title": "Занятия во дворе",
+    "duration": 12.44,
+    "source_name": "WhatsApp Video 2026-11-20 at 12.17.05.mp4",
+    "source_sha256": "c8d5409f08c297e926bb2f3e0ecf942bb9032f2bf47775fca4b41deb7171dd25",
+    "featured": false,
+    "size": 2269758
+  },
+  {
+    "slug": "learning-with-friends",
+    "title": "Учимся вместе",
+    "duration": 19.63,
+    "source_name": "WhatsApp Video 2026-11-20 at 12.17.07.mp4",
+    "source_sha256": "1398b698f059db33c8bf45188ad423f9fbd0376923a7d101c8640e04521686e3",
+    "featured": false,
+    "size": 3586912
+  },
+  {
+    "slug": "school-community",
+    "title": "Рядом с учителями",
+    "duration": 57.26,
+    "source_name": "WhatsApp Video 2026-11-20 at 12.18.11.mp4",
+    "source_sha256": "bc05b44fc0e5be8bddbd68bd1deb8c6236331c7a320748643b494fa52b3054e6",
+    "featured": false,
+    "size": 10481902
+  },
+  {
+    "slug": "temporary-classrooms",
+    "title": "Временные пространства",
+    "duration": 28.17,
+    "source_name": "WhatsApp Video 2026-11-20 at 12.18.14 (1).mp4",
+    "source_sha256": "4d1dd8ef3796bb0b440d98080ca90b3486c17c5c0891c343380b1bd4fd5208db",
+    "featured": false,
+    "size": 4885052
+  },
+  {
+    "slug": "school-courtyard",
+    "title": "Школьный двор",
+    "duration": 20.32,
+    "source_name": "WhatsApp Video 2026-11-20 at 12.18.14 (2).mp4",
+    "source_sha256": "086c4463a876b92929945d99bd1ada5d48c973d77ace23970d4dd335b4e1e0cb",
+    "featured": false,
+    "size": 3727857
+  },
+  {
+    "slug": "community-gathering",
+    "title": "Вся школа вместе",
+    "duration": 50.09,
+    "source_name": "WhatsApp Video 2026-11-20 at 12.18.14.mp4",
+    "source_sha256": "72738b81a28c4fef4db3ab33784fa502c6ec044843b2148c262cf9a5934f0dd1",
+    "featured": false,
+    "size": 9466382
+  },
+  {
+    "slug": "everyday-school",
+    "title": "Обычный школьный день",
+    "duration": 36.54,
+    "source_name": "WhatsApp Video 2026-11-20 at 12.20.57.mp4",
+    "source_sha256": "f9d7dcb62f3c04b41f0db9959e105c08a3b77138dd5eefb35a9d304122609220",
+    "featured": false,
+    "size": 6663873
+  },
+  {
+    "slug": "inside-classroom",
+    "title": "За общим столом",
+    "duration": 10.76,
+    "source_name": "WhatsApp Video 2026-11-20 at 12.20.58.mp4",
+    "source_sha256": "823bff3846d1bf404afa10343a04263bab6b79b98b100e9ec548101f7eb4b04a",
+    "featured": false,
+    "size": 1829108
+  }
+]
