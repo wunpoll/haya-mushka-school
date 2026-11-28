@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://beit-chaya-mushka-school.jurenites.chatgpt.site/sitemap.xml

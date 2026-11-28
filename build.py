@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 from typography import keep_word_pairs
 from branding import brand_school_names
+from localization import localize, LANGUAGES, ORIGIN
 
 ROOT = Path(__file__).resolve().parent
 
@@ -46,14 +47,14 @@ def media_section():
 def main():
     card = (ROOT / 'templates/donation-form.html').read_text().strip()
     block = '<!-- DONATION_FORM_START -->\n' + card + '\n<!-- DONATION_FORM_END -->'
-    for page in (ROOT / 'dist').rglob('*.html'):
-        source = page.read_text()
+    for page_name, template in [('home', 'page.html'), ('donate', 'donate-page.html')]:
+        source = (ROOT / 'templates' / template).read_text()
         source, count = re.subn(
             r'<!-- DONATION_FORM_START -->.*?<!-- DONATION_FORM_END -->',
             lambda _: block, source, flags=re.S,
         )
         if count != 1:
-            raise ValueError(f'Expected one donation form in {page}')
+            raise ValueError(f'Expected one donation form in {template}')
         if '<!-- HERO_VIDEO_START -->' in source:
             featured = [item for item in json.loads((ROOT / 'media.json').read_text()) if item['featured']]
             if len(featured) != 1:
@@ -71,8 +72,21 @@ def main():
         for name in ('style.css', 'app.js'):
             version = sha256((ROOT / 'dist' / name).read_bytes()).hexdigest()[:12]
             source = re.sub(r'/' + re.escape(name) + r'(?:\?v=[^"\s]*)?', '/' + name + '?v=' + version, source)
-        page.write_text(keep_word_pairs(brand_school_names(source)))
-    print('Updated both pages with the shared donation form and protected word pairs.')
+        source = brand_school_names(source)
+        for language in LANGUAGES:
+            rendered = keep_word_pairs(localize(source, language, page_name))
+            folder = ROOT / 'dist' / language
+            if page_name == 'donate':
+                folder /= 'donate'
+            folder.mkdir(parents=True, exist_ok=True)
+            (folder / 'index.html').write_text(rendered)
+            if language == 'ru':
+                alias = ROOT / 'dist' / ('donate/index.html' if page_name == 'donate' else 'index.html')
+                alias.write_text(rendered)
+    urls = [f'{ORIGIN}/{language}/{suffix}' for language in LANGUAGES for suffix in ['', 'donate/']]
+    (ROOT / 'dist/sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url}</loc></url>' for url in urls) + '</urlset>\n')
+    (ROOT / 'dist/robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: ' + ORIGIN + '/sitemap.xml\n')
+    print('Built Russian, English and Hebrew home and donation pages, with Russian root aliases.')
 
 
 if __name__ == '__main__':

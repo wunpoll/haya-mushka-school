@@ -65,3 +65,12 @@ MONEY TYPOGRAPHY
 Amounts use ordinary spaces, CSS nowrap and word-spacing. The currency symbol
 uses one inline span at the same font size and line height, with weight 700.
 The typography pass preserves ordinary spaces inside amounts and preset buttons.
+
+
+MULTILINGUAL PAGES (28 November 2026)
+Russian, English and Hebrew are rendered as independent static pages at /ru/, /en/ and /he/. Each locale also has a /donate/ page. The original / and /donate/ addresses remain Russian aliases.
+Edit Russian page content in templates/page.html and templates/donate-page.html. Donation and media templates remain shared. translations.json maps source text to English and Hebrew. build.py fails when a translated string is missing. Do not edit generated dist HTML. CSS and JavaScript remain in dist/style.css and dist/app.js.
+Run python3 build.py, then python3 -m unittest discover -s tests -p 'test_*.py' -v. Run node tests/media.test.cjs for muted-playback behavior.
+The language menu matches the Hanukkah site's disclosure pattern. It works without JavaScript; Escape and outside-click dismissal enhance it. Locale switching on a donation page stays on a donation page. Links to the Hanukkah site use the matching language.
+Hebrew uses RTL layout and the bundled Frank Ruhl Libre font for headings and school branding. Money, telephone numbers, email addresses and video durations retain LTR ordering. No videos play automatically; the existing mute defaults remain.
+The linked appeal PDF remains the original Russian document and is labelled as Russian in English and Hebrew. Media content has not been dubbed or subtitled as part of the page translation.

@@ -1,3 +1,17 @@
+// Same native disclosure menu used by the Hanukkah website.
+const languageMenu = document.querySelector('.language');
+if (languageMenu) {
+  document.addEventListener('click', event => {
+    if (!languageMenu.contains(event.target)) languageMenu.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && languageMenu.open) {
+      languageMenu.open = false;
+      languageMenu.querySelector('summary').focus();
+    }
+  });
+}
+
 document.querySelectorAll('form[data-donation-form]').forEach(form => {
   const input = form.querySelector('[name="sum"]');
   const options = [...form.querySelectorAll('[data-amount]')];

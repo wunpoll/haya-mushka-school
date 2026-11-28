@@ -166,3 +166,48 @@ a.button:not(.outline),a.button:not(.outline):hover,a.button:not(.outline):focus
 .hero-video{width:100%;min-width:0;align-self:center}
 .hero-video .video-title{min-width:0}
 .hero-video .video-frame{aspect-ratio:16/9}
+
+/* Language disclosure shares Hanukkah's structure and interaction. */
+@font-face{font-family:'Frank Ruhl Libre';src:url('/assets/frank-ruhl-libre-regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+.header{position:relative;z-index:20;gap:24px}
+.header .brand{min-width:0}
+.header nav{margin-left:0;margin-inline-start:auto;gap:24px}
+.header>.text-link{margin-left:0;margin-inline-start:auto}
+.language-control{flex:none;margin-inline-start:0}
+.language{position:relative;font-size:14px;z-index:65}
+.language summary{display:flex;align-items:center;justify-content:center;gap:10px;min-width:44px;min-height:44px;padding:12px 0;list-style:none;cursor:pointer;user-select:none}
+.language summary::-webkit-details-marker{display:none}
+.language .chevron{width:6px;height:6px;border-right:1px solid;border-bottom:1px solid;transform:rotate(45deg);margin:-4px 2px 0}
+.language[open] .chevron{transform:rotate(225deg);margin-top:3px}
+.language-menu{position:absolute;top:48px;inset-inline-end:-10px;min-width:150px;padding:10px;border:1px solid var(--line);background:var(--page);box-shadow:0 12px 34px #35263218}
+.language-menu a{display:block;padding:10px 14px;text-align:start}
+.language-menu a[aria-current]{color:var(--brand);background:var(--surface)}
+.language-menu a:hover,.language-menu a:focus-visible{color:var(--deep);background:var(--surface)}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] .brand span,html[dir=rtl] .school-name,html[dir=rtl] .facts strong,html[dir=rtl] .story-note>p,html[dir=rtl] .congress-name-type{font-family:'Frank Ruhl Libre',Georgia,serif;letter-spacing:normal}
+html[dir=rtl] .brand small{font-family:Arial,sans-serif}
+html[dir=rtl] body{font-family:Arial,sans-serif}
+html[dir=rtl] h1,html[dir=rtl] h2{line-height:1.14}
+html[dir=rtl] em{font-style:normal}
+html[dir=rtl] .faq summary{padding-right:0;padding-left:35px}
+html[dir=rtl] .faq summary:after{right:auto;left:2px}
+html[dir=rtl] .amount-input input::placeholder{font-family:Arial,sans-serif;direction:rtl}
+.amount-input{direction:ltr}
+[dir=ltr].money-amount,[dir=ltr].budget-amount,[dir=ltr].amount-value,[dir=ltr].video-duration,a[dir=ltr]{unicode-bidi:isolate}
+.money-amount{display:inline-block}
+[dir=rtl] .hero-place>span:last-child{margin-left:0;margin-right:16px}
+[dir=rtl] .check{direction:rtl;text-align:right}
+[dir=rtl] .operating-breakdown dd{text-align:end}
+.partner-identity{direction:ltr}
+@media(max-width:1100px){.header{gap:18px}.header nav{gap:18px}.header .brand span{font-size:1.4rem}.header .brand small{font-size:.875rem}}
+@media(max-width:900px){.header nav{display:none}.header>.button{margin-inline-start:auto}.header .brand{flex:1}.header .brand small{font-size:.875rem}}
+@media(max-width:600px){
+ .header{height:auto;min-height:100px;padding-block:16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 16px}
+ .header .brand{grid-column:1;grid-row:1}.header .brand span{font-size:1.35rem}.header .brand small{font-size:.875rem}
+ .header .language-control{grid-column:2;grid-row:1;align-self:start}
+ .header>.button,.header>.text-link{grid-column:1/-1;grid-row:2;justify-self:start;margin:0;min-height:44px}
+ .language-menu{inset-inline-end:0}
+ .facts .continuity-copy{font-size:clamp(.7rem,2.8vw,.875rem)}
+ html[lang=en] .facts>div:last-child>strong{font-size:2.2rem}
+}
+
+@media(max-width:600px){html[lang=he] .hero h1{font-size:clamp(2.2rem,8.8vw,3.5rem)}}
