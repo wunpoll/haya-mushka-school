@@ -180,7 +180,7 @@ a.button:not(.outline),a.button:not(.outline):hover,a.button:not(.outline):focus
 .language .chevron{width:6px;height:6px;border-right:1px solid;border-bottom:1px solid;transform:rotate(45deg);margin:-4px 2px 0}
 .language[open] .chevron{transform:rotate(225deg);margin-top:3px}
 .language-menu{position:absolute;top:48px;inset-inline-end:-10px;min-width:150px;padding:10px;border:1px solid var(--line);background:var(--page);box-shadow:0 12px 34px #35263218}
-.language-menu a{display:block;padding:10px 14px;text-align:start}
+.language-menu a{display:block;padding:10px 14px;text-align:left;direction:ltr}
 .language-menu a[aria-current]{color:var(--brand);background:var(--surface)}
 .language-menu a:hover,.language-menu a:focus-visible{color:var(--deep);background:var(--surface)}
 html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] .brand span,html[dir=rtl] .school-name,html[dir=rtl] .facts strong,html[dir=rtl] .story-note>p,html[dir=rtl] .congress-name-type{font-family:'Frank Ruhl Libre',Georgia,serif;letter-spacing:normal}

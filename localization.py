@@ -75,7 +75,7 @@ def localize(source, language, page):
     suffix = 'donate/' if page == 'donate' else ''
     label = {'ru': 'Язык', 'en': 'Language', 'he': 'שפה'}[language]
     links = ''.join(
-        f'<a href="/{code}/{suffix}" lang="{code}" hreflang="{code}" dir="{ "rtl" if code == "he" else "ltr"}"'
+        f'<a href="/{code}/{suffix}" lang="{code}" hreflang="{code}" dir="ltr"'
         + (' aria-current="page"' if code == language else '') + f'>{name}</a>'
         for code, name in LANGUAGES.items()
     )
