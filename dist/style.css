@@ -211,3 +211,6 @@ html[dir=rtl] .amount-input input::placeholder{font-family:Arial,sans-serif;dire
 }
 
 @media(max-width:600px){html[lang=he] .hero h1{font-size:clamp(2.2rem,8.8vw,3.5rem)}}
+
+/* Match inline school branding to the surrounding story text. */
+.story-copy .school-name{font-size:1.2em;line-height:inherit}
