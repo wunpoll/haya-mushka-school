@@ -89,11 +89,11 @@ def localize(source, language, page):
     html = re.sub(r'<meta\s+(?:property|name)="(?:og:|twitter:)[^"]+"[^>]*>', '', html)
     title = unescape(re.search(r'<title>(.*?)</title>', html, re.S).group(1))
     description = unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))
-    image = ORIGIN + '/assets/school-share-' + language + '-v2.png'
+    image = ORIGIN + '/assets/school-share-logo-v3.png'
     alt = {
-        'ru': 'Бейт Хая Мушка. Школа для 150 девочек. Логотип школы.',
-        'en': 'Beit Chaya Mushka. A school for 150 girls. School logo.',
-        'he': 'בית חיה מושקא. בית ספר ל־150 תלמידות. סמל בית הספר.',
+        'ru': 'Логотип школы «Бейт Хая Мушка».',
+        'en': 'Beit Chaya Mushka school logo.',
+        'he': 'סמל בית הספר בית חיה מושקא.',
     }[language]
     locales = {'ru': 'ru_RU', 'en': 'en_US', 'he': 'he_IL'}
     properties = {
