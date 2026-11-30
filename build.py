@@ -69,7 +69,7 @@ def main():
                 r'<!-- SCHOOL_MEDIA_START -->.*?<!-- SCHOOL_MEDIA_END -->',
                 lambda _: media_section(), source, flags=re.S,
             )
-        for name in ('style.css', 'app.js'):
+        for name in ('style.css', 'app.js', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png'):
             version = sha256((ROOT / 'dist' / name).read_bytes()).hexdigest()[:12]
             source = re.sub(r'/' + re.escape(name) + r'(?:\?v=[^"\s]*)?', '/' + name + '?v=' + version, source)
         source = brand_school_names(source)
