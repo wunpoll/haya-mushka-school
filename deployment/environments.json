@@ -1,0 +1,17 @@
+{
+  "hosting_server": "server292.hosting.reg.ru",
+  "hosting_user": "u3590863",
+  "production": {
+    "origin": "https://donationchayamushka.ru",
+    "document_root": "/var/www/u3590863/data/www/donationchayamushka.ru",
+    "environment_file": "/var/www/u3590863/data/config/haya-mushka-school/production.env",
+    "dns_cutover_performed": false
+  },
+  "staging": {
+    "origin": "https://staging.donationchayamushka.ru",
+    "document_root": "/var/www/u3590863/data/www/staging.donationchayamushka.ru",
+    "environment_file": "/var/www/u3590863/data/config/haya-mushka-school/staging.env",
+    "indexing": false
+  },
+  "environment_file_usage": "Deployment metadata for this static website. HTML/CSS/JS do not load server .env files at runtime."
+}

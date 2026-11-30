@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-30T15:03:36.386724+00:00",
+  "favicon": {
+    "source": "/Users/alexanderilivanov/Downloads/favicon.svg",
+    "sha256": "a7b49466f8262c65da7cf4a9a6f0015ff647d08841b4e7667392e2bf7d426786",
+    "source_unchanged": true,
+    "sites_version": 32,
+    "sites_url": "https://beit-chaya-mushka-school.jurenites.chatgpt.site",
+    "sites_deployment_status": "succeeded",
+    "reg_ru_production_copy_updated": true,
+    "staging_copy_updated": true
+  },
+  "staging": {
+    "url": "https://staging.donationchayamushka.ru",
+    "http_verified_using_origin_ip": true,
+    "html_pages_verified": 8,
+    "asset_files_matching_production": 48,
+    "robots_indexing_disabled": true,
+    "authoritative_dns": "31.31.197.39",
+    "tls_status": "awaiting_dns_propagation",
+    "certificate_name": "staging.donationchayamushka.ru_le1",
+    "dns_propagation": {
+      "ns1_reg_ru": "31.31.197.39",
+      "ns2_reg_ru": "31.31.197.39",
+      "public_resolvers": "Parent domain delegation unavailable: NXDOMAIN from .ru zone via 1.1.1.1 and 8.8.8.8",
+      "automatic_tls_retry_scheduled": "2026-11-30 18:07:00 Europe/Moscow"
+    }
+  },
+  "production_dns_preserved": {
+    "@": "95.163.244.138",
+    "www": "95.163.244.138"
+  }
+}

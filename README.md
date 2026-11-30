@@ -28,3 +28,26 @@ Payment forms use a live external checkout; do not submit test payments.
 ## Original resources
 
 `source-assets/`: original supplied media and documents, kept for reference. Not included in the `dist/` deployment.
+
+## Production and staging hosting
+
+The school uses separate public directories on the Congress REG.RU account:
+
+| Environment | Public directory |
+| --- | --- |
+| Production | `/var/www/u3590863/data/www/donationchayamushka.ru` |
+| Staging | `/var/www/u3590863/data/www/staging.donationchayamushka.ru` |
+
+Staging URL: https://staging.donationchayamushka.ru/
+
+Environment configuration files are stored outside the public directories, in
+`/var/www/u3590863/data/config/haya-mushka-school/production.env` and
+`/var/www/u3590863/data/config/haya-mushka-school/staging.env`, with owner-only permissions.
+They describe the deployment environment, origin and document root. This static website
+does not read `.env` files at runtime. Never upload environment files to `www`.
+
+Only deploy `dist` assets into the selected environment. For staging, use its own
+origin in canonical links, hreflang links and sitemap URLs, and keep the noindex
+meta tag and `robots.txt` exclusion. Changes in staging do not update production.
+The staging setup did not switch the production domain or its DNS records.
+See `deployment/environments.json` for the exact paths.
