@@ -5,7 +5,7 @@
     "origin": "https://donationchayamushka.ru",
     "document_root": "/var/www/u3590863/data/www/donationchayamushka.ru",
     "environment_file": "/var/www/u3590863/data/config/haya-mushka-school/production.env",
-    "dns_cutover_performed": false
+    "dns_cutover_performed": true
   },
   "staging": {
     "origin": "https://staging.donationchayamushka.ru",

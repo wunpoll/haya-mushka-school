@@ -49,5 +49,7 @@ does not read `.env` files at runtime. Never upload environment files to `www`.
 Only deploy `dist` assets into the selected environment. For staging, use its own
 origin in canonical links, hreflang links and sitemap URLs, and keep the noindex
 meta tag and `robots.txt` exclusion. Changes in staging do not update production.
-The staging setup did not switch the production domain or its DNS records.
+Production was activated on 2026-11-30. Its root and www DNS records now point to
+31.31.197.39, and its trusted HTTPS certificate has been verified. DNS caches may
+temporarily retain the previous address. See `deployment/school-production-receipt.json`.
 See `deployment/environments.json` for the exact paths.

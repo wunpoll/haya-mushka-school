@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "origin": "https://donationchayamushka.ru",
+  "hosting_ip": "31.31.197.39",
+  "document_root": "/var/www/u3590863/data/www/donationchayamushka.ru",
+  "dns": {
+    "root_and_www_updated": true,
+    "authoritative_and_cloudflare_verified": true,
+    "local_resolver_still_cached_old_address": "95.163.244.138"
+  },
+  "tls": {
+    "certificate": "donationchayamushka.ru_le1",
+    "panel_expiration_date": "2027-02-28",
+    "trusted_https_verified_with_curl_resolve": true
+  },
+  "content": {
+    "source_commit": "926bfd9",
+    "congress_link_verified": true,
+    "favicon_updated": true,
+    "direct_help_email_removed": true
+  },
+  "notes": [
+    "Production canonical and alternate URLs and sitemap use the production origin.",
+    "The local Sites build retains its existing publishing origin.",
+    "HTTPS was verified against the hosting IP; local DNS propagation remains pending."
+  ]
+}
