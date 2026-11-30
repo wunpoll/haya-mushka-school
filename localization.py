@@ -89,7 +89,7 @@ def localize(source, language, page):
     html = re.sub(r'<meta\s+(?:property|name)="(?:og:|twitter:)[^"]+"[^>]*>', '', html)
     title = unescape(re.search(r'<title>(.*?)</title>', html, re.S).group(1))
     description = unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))
-    image = ORIGIN + '/assets/school-share-' + language + '-v1.jpg'
+    image = ORIGIN + '/assets/school-share-' + language + '-v2.png'
     alt = {
         'ru': 'Бейт Хая Мушка. Школа для 150 девочек. Логотип школы.',
         'en': 'Beit Chaya Mushka. A school for 150 girls. School logo.',
@@ -98,7 +98,7 @@ def localize(source, language, page):
     locales = {'ru': 'ru_RU', 'en': 'en_US', 'he': 'he_IL'}
     properties = {
         'og:type': 'website', 'og:title': title, 'og:description': description,
-        'og:image': image, 'og:image:secure_url': image, 'og:image:type': 'image/jpeg',
+        'og:image': image, 'og:image:secure_url': image, 'og:image:type': 'image/png',
         'og:image:width': '1200', 'og:image:height': '630', 'og:image:alt': alt,
         'og:locale': locales[language],
     }
