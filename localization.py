@@ -1,5 +1,5 @@
 """Render translated static HTML and locale-aware navigation."""
-from html import escape
+from html import escape, unescape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -85,5 +85,26 @@ def localize(source, language, page):
     metadata = f'<link rel="canonical" href="{canonical}"><meta property="og:url" content="{canonical}">'
     metadata += ''.join(f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}/{code}/{suffix}">' for code in LANGUAGES)
     metadata += f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}/ru/{suffix}">'
+    # Social crawlers consume server-rendered metadata, without running JavaScript.
+    html = re.sub(r'<meta\s+(?:property|name)="(?:og:|twitter:)[^"]+"[^>]*>', '', html)
+    title = unescape(re.search(r'<title>(.*?)</title>', html, re.S).group(1))
+    description = unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))
+    image = ORIGIN + '/assets/school-share-' + language + '-v1.jpg'
+    alt = {
+        'ru': 'Бейт Хая Мушка. Школа для 150 девочек. Логотип школы.',
+        'en': 'Beit Chaya Mushka. A school for 150 girls. School logo.',
+        'he': 'בית חיה מושקא. בית ספר ל־150 תלמידות. סמל בית הספר.',
+    }[language]
+    locales = {'ru': 'ru_RU', 'en': 'en_US', 'he': 'he_IL'}
+    properties = {
+        'og:type': 'website', 'og:title': title, 'og:description': description,
+        'og:image': image, 'og:image:secure_url': image, 'og:image:type': 'image/jpeg',
+        'og:image:width': '1200', 'og:image:height': '630', 'og:image:alt': alt,
+        'og:locale': locales[language],
+    }
+    metadata += ''.join('<meta property="' + name + '" content="' + escape(value, quote=True) + '">' for name, value in properties.items())
+    metadata += ''.join('<meta property="og:locale:alternate" content="' + value + '">' for code, value in locales.items() if code != language)
+    twitter = {'twitter:card': 'summary_large_image', 'twitter:title': title, 'twitter:description': description, 'twitter:image': image, 'twitter:image:alt': alt}
+    metadata += ''.join('<meta name="' + name + '" content="' + escape(value, quote=True) + '">' for name, value in twitter.items())
     html = html.replace('</head>', metadata + '</head>', 1)
     return html
